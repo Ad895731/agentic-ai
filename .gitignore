@@ -1,0 +1,12 @@
+# Secret API keys ko GitHub par push hone se bachane ke liye
+.env
+
+# Virtual environment aur Python cache files
+myenv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints aur macOS files
+.ipynb_checkpoints/
+.DS_Store
